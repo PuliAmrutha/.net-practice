@@ -1,0 +1,14 @@
+C:\Users\pulia\Downloads\collectionsapp\bin\Debug\net10.0\collectionsapp.exe
+C:\Users\pulia\Downloads\collectionsapp\bin\Debug\net10.0\collectionsapp.deps.json
+C:\Users\pulia\Downloads\collectionsapp\bin\Debug\net10.0\collectionsapp.runtimeconfig.json
+C:\Users\pulia\Downloads\collectionsapp\bin\Debug\net10.0\collectionsapp.dll
+C:\Users\pulia\Downloads\collectionsapp\bin\Debug\net10.0\collectionsapp.pdb
+C:\Users\pulia\Downloads\collectionsapp\obj\Debug\net10.0\collectionsapp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pulia\Downloads\collectionsapp\obj\Debug\net10.0\collectionsapp.AssemblyInfoInputs.cache
+C:\Users\pulia\Downloads\collectionsapp\obj\Debug\net10.0\collectionsapp.AssemblyInfo.cs
+C:\Users\pulia\Downloads\collectionsapp\obj\Debug\net10.0\collectionsapp.csproj.CoreCompileInputs.cache
+C:\Users\pulia\Downloads\collectionsapp\obj\Debug\net10.0\collectionsapp.dll
+C:\Users\pulia\Downloads\collectionsapp\obj\Debug\net10.0\refint\collectionsapp.dll
+C:\Users\pulia\Downloads\collectionsapp\obj\Debug\net10.0\collectionsapp.pdb
+C:\Users\pulia\Downloads\collectionsapp\obj\Debug\net10.0\collectionsapp.genruntimeconfig.cache
+C:\Users\pulia\Downloads\collectionsapp\obj\Debug\net10.0\ref\collectionsapp.dll
