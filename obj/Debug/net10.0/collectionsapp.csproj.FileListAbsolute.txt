@@ -12,3 +12,4 @@ C:\Users\pulia\Downloads\collectionsapp\obj\Debug\net10.0\refint\collectionsapp.
 C:\Users\pulia\Downloads\collectionsapp\obj\Debug\net10.0\collectionsapp.pdb
 C:\Users\pulia\Downloads\collectionsapp\obj\Debug\net10.0\collectionsapp.genruntimeconfig.cache
 C:\Users\pulia\Downloads\collectionsapp\obj\Debug\net10.0\ref\collectionsapp.dll
+C:\Users\pulia\Downloads\collectionsapp\obj\Debug\net10.0\collectionsapp.sourcelink.json
