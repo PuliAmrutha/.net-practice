@@ -1,7 +1,23 @@
 ﻿using System.Runtime.CompilerServices;
+
+Laptop lap1=new Laptop();
+lap1.Notify();
+MainClass obj3 = new MainClass();
+obj3.performOperation();
+
+
+
+ArrayList<string> a2 = new ArrayList<string>();
+
+a2.push("Hello");
+a2.push("Welcome");
+a2.push("CSharp");
+
+a2.display();
+
 QueueExample obj = new QueueExample();
 obj.display();
-StackEample obj1=new StackEample();
+StackEample obj1 = new StackEample();
 obj1.display();
 HashSet<int> a = new() { 10, 20, 30 };
 HashSet<int> b = new() { 12, 13, 14, 30 };

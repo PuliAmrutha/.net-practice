@@ -1,0 +1,14 @@
+D:\linq-Application\obj\Debug\net10.0\linq-Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\linq-Application\obj\Debug\net10.0\linq-Application.AssemblyInfoInputs.cache
+D:\linq-Application\obj\Debug\net10.0\linq-Application.AssemblyInfo.cs
+D:\linq-Application\obj\Debug\net10.0\linq-Application.csproj.CoreCompileInputs.cache
+D:\linq-Application\bin\Debug\net10.0\linq-Application.exe
+D:\linq-Application\bin\Debug\net10.0\linq-Application.deps.json
+D:\linq-Application\bin\Debug\net10.0\linq-Application.runtimeconfig.json
+D:\linq-Application\bin\Debug\net10.0\linq-Application.dll
+D:\linq-Application\bin\Debug\net10.0\linq-Application.pdb
+D:\linq-Application\obj\Debug\net10.0\linq-Application.dll
+D:\linq-Application\obj\Debug\net10.0\refint\linq-Application.dll
+D:\linq-Application\obj\Debug\net10.0\linq-Application.pdb
+D:\linq-Application\obj\Debug\net10.0\linq-Application.genruntimeconfig.cache
+D:\linq-Application\obj\Debug\net10.0\ref\linq-Application.dll
