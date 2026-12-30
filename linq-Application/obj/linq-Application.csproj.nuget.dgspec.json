@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\linq-Application\\linq-Application.csproj": {}
+    "C:\\Users\\pulia\\Downloads\\collectionsapp\\linq-Application\\linq-Application.csproj": {}
   },
   "projects": {
-    "D:\\linq-Application\\linq-Application.csproj": {
+    "C:\\Users\\pulia\\Downloads\\collectionsapp\\linq-Application\\linq-Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\linq-Application\\linq-Application.csproj",
+        "projectUniqueName": "C:\\Users\\pulia\\Downloads\\collectionsapp\\linq-Application\\linq-Application.csproj",
         "projectName": "linq-Application",
-        "projectPath": "D:\\linq-Application\\linq-Application.csproj",
+        "projectPath": "C:\\Users\\pulia\\Downloads\\collectionsapp\\linq-Application\\linq-Application.csproj",
         "packagesPath": "C:\\Users\\pulia\\.nuget\\packages\\",
-        "outputPath": "D:\\linq-Application\\obj\\",
+        "outputPath": "C:\\Users\\pulia\\Downloads\\collectionsapp\\linq-Application\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\pulia\\AppData\\Roaming\\NuGet\\NuGet.Config"
