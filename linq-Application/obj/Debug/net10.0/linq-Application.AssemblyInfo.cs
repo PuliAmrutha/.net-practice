@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("linq-Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+13256826f93328e9f986931adc74951241d1491d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3b934aad91eaeffa1956472339b5a2d9bca495c3")]
 [assembly: System.Reflection.AssemblyProductAttribute("linq-Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("linq-Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
